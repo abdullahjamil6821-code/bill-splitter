@@ -22,4 +22,5 @@ if __name__ == "__main__":
     print("E1:", 7 / 2, 7 // 2, -7 // 2, 7 % 3, divmod(17, 5), len(str(2 ** 1000)))
     print("E2:", float_share, "sum:", float_sum, "missing:", round(100 - float_sum, 2))
     print("E3:", after_tip)
-    print("E4:", e4_float_decimal, "!=", e4_str_decimal)
+    print("E4:", e4_float_decimal, "!=", e4_str_decimal, "->", e4_float_decimal != e4_str_decimal)
+    print("E4 why: Decimal(0.1) wraps the binary float approximation; Decimal('0.1') reads exact '0.1'.")
